@@ -12,8 +12,8 @@ public class JdbcDemo {
 
     public static void main(String[] args) {
         try {
-            Server webServer = Server.createWebServer("-webPort", "8082", "-tcpAllowOthers").start();
-            System.out.println("H2 Console started at: http://localhost:8082");
+            Server webServer = Server.createWebServer("-webPort", "8081", "-tcpAllowOthers").start();
+            System.out.println("H2 Console started at: http://localhost:8081");
 
             try (Connection connection = DriverManager.getConnection(URL, USER, PASSWORD)) {
                 System.out.println("Connected to H2 in-memory database.\n");
